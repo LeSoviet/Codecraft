@@ -1,0 +1,66 @@
+# Nivel 2: Sistemas y Abstracción
+
+**Objetivo del Nivel:** Profundizar en la relación entre el código y el sistema subyacente. Introducir el paradigma de Programación Orientada a Objetos (POO) para crear abstracciones potentes y sentar las bases para el desarrollo de software a gran escala.
+
+---
+
+### Módulo 1: Programación Orientada a Objetos (POO)
+
+*   **1.1. El Salto a la Abstracción:**
+    *   Limitaciones de la programación procedural.
+    *   **Clases y Objetos:** Moldes y sus instancias. La base de la POO.
+*   **1.2. Pilares de la POO:**
+    *   **Encapsulamiento:** Ocultar la complejidad interna y exponer solo lo necesario (atributos y métodos).
+    *   **Herencia:** Crear nuevas clases a partir de otras existentes para reutilizar código (`clase padre`, `clase hija`).
+    *   **Polimorfismo:** Objetos de diferentes clases que responden al mismo mensaje (método).
+*   **1.3. Conceptos Avanzados de POO:**
+    *   Clases abstractas e interfaces (conceptuales en Python).
+    *   Métodos estáticos y de clase.
+
+---
+
+### Módulo 2: El Sistema Operativo y el Software
+
+*   **2.1. Procesos y Memoria:**
+    *   **¿Qué es un proceso?:** Un programa en ejecución.
+    *   **Gestión de Memoria:** El Stack (memoria estática) y el Heap (memoria dinámica).
+    *   Entender cómo el SO asigna recursos a las aplicaciones.
+*   **2.2. El Sistema de Archivos (File System) a Fondo:**
+    *   Permisos de archivos (lectura, escritura, ejecución).
+    *   Manipulación de archivos y directorios con scripts (crear, borrar, renombrar, listar).
+*   **2.3. Concurrencia vs. Paralelismo:**
+    *   Introducción a los hilos (Threads).
+    *   Comprender la diferencia entre ejecutar múltiples tareas de forma concurrente y paralela.
+
+---
+
+### Módulo 3: Estructuras de Datos y Algoritmos (Parte I)
+
+*   **3.1. Eficiencia y Notación Big O:**
+    *   ¿Por qué no todos los algoritmos son iguales?
+    *   Medir la eficiencia en tiempo (Time Complexity) y espacio (Space Complexity).
+    *   Entender `O(1)`, `O(n)`, `O(n²)`, `O(log n)`.
+*   **3.2. Algoritmos de Búsqueda y Ordenamiento:**
+    *   **Búsqueda Lineal y Búsqueda Binaria.**
+    *   **Algoritmos de Ordenamiento:** Bubble Sort (conceptual), Selection Sort, Insertion Sort.
+*   **3.3. Estructuras de Datos Lineales Avanzadas:**
+    *   **Pilas (Stacks):** LIFO (Last-In, First-Out).
+    *   **Colas (Queues):** FIFO (First-In, First-Out).
+
+---
+
+### Módulo 4: APIs y Comunicación entre Procesos
+
+*   **4.1. Introducción a las APIs (Application Programming Interface):**
+    *   ¿Qué son y por qué dominan el desarrollo de software?
+    *   Cómo un programa utiliza los servicios de otro.
+*   **4.2. El Formato de Datos JSON:**
+    *   El estándar de facto para el intercambio de datos en la web.
+    *   Serialización (de objeto a JSON) y Deserialización (de JSON a objeto).
+*   **4.3. Realizar Peticiones HTTP:**
+    *   Consumir una API pública desde un script de Python (usando la librería `requests`).
+    *   Entender los métodos HTTP: `GET`, `POST`.
+
+---
+
+**Proyecto Final del Nivel 2:** Crear una aplicación de consola que consume la API de un servicio público (ej. una API del clima, de películas como TheMovieDB, o de chistes). La aplicación debe permitir al usuario buscar información (ej. el clima de una ciudad, los detalles de una película) y presentar los datos de forma clara. El código debe estar estructurado utilizando Clases y Objetos (ej. una clase `ApiService` para manejar la comunicación, una clase `Movie` o `WeatherReport` para modelar los datos).

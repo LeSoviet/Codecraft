@@ -1,0 +1,28 @@
+/* Estilos base, variables, etc. */
+:root {
+  --bg-color-light: #f1f5f9;
+  --text-color-light: #0f172a;
+  --primary-color: #3b82f6;
+  /* ... otros colores ... */
+}
+
+.dark-theme {
+  --bg-color-light: #0f172a;
+  --text-color-light: #f1f5f9;
+  /* ... otros colores ... */
+}
+
+body {
+  background-color: var(--bg-color-light);
+  color: var(--text-color-light);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Estilos para header, hero, etc. */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}

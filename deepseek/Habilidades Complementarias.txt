@@ -1,0 +1,67 @@
+# Habilidades Complementarias (Soft Skills)
+
+**Objetivo:** Desarrollar las competencias interpersonales, comunicativas y profesionales que son cruciales para el éxito y el liderazgo en la industria tecnológica. Estas habilidades son el multiplicador de la capacidad técnica y son esenciales para el trabajo en equipo, la resolución de conflictos y el crecimiento profesional.
+
+---
+
+### Módulo 1: Comunicación Efectiva
+
+*   **1.1. Comunicación Asertiva y Escucha Activa:**
+    *   Expresar ideas y opiniones de forma clara, directa y respetuosa.
+    *   Aprender a escuchar para entender, no solo para responder.
+    *   El arte de dar y recibir feedback constructivo.
+*   **1.2. Comunicación Escrita Profesional:**
+    *   Redacción de correos electrónicos claros y concisos.
+    *   Documentación técnica: Escribir `READMEs`, wikis y comentarios que otros puedan entender.
+    *   Comunicación en herramientas asíncronas (Slack, Teams).
+*   **1.3. Presentaciones y Oratoria:**
+    *   Estructurar y presentar una idea o proyecto técnico a una audiencia.
+    *   Técnicas para hablar en público con confianza.
+    *   Adaptar el mensaje a diferentes audiencias (técnicas y no técnicas).
+
+---
+
+### Módulo 2: Trabajo en Equipo y Colaboración
+
+*   **2.1. Psicología del Trabajo en Equipo:**
+    *   Fases de desarrollo de un equipo (Forming, Storming, Norming, Performing).
+    *   Roles dentro de un equipo y cómo identificar tus fortalezas.
+*   **2.2. Resolución de Conflictos:**
+    *   Identificar la raíz de los desacuerdos (técnicos o interpersonales).
+    *   Estrategias para mediar y encontrar soluciones ganar-ganar.
+*   **2.3. Pair Programming y Revisiones de Código (Code Reviews):**
+    *   Técnicas para programar en pareja de forma efectiva.
+    *   Cómo realizar una revisión de código que sea útil, respetuosa y que mejore la calidad del software y del equipo.
+
+---
+
+### Módulo 3: Productividad y Gestión Personal
+
+*   **3.1. Metodologías de Productividad:**
+    *   Técnicas como Pomodoro, GTD (Getting Things Done), Time Blocking.
+    *   Encontrar el sistema que mejor se adapte a tu estilo de trabajo.
+*   **3.2. Gestión del Tiempo y Priorización:**
+    *   La matriz de Eisenhower (Urgente vs. Importante).
+    *   Establecer metas realistas y desglosar tareas complejas.
+*   **3.3. Enfoque y Manejo de la Distracción:**
+    *   Técnicas para mantener la concentración en un mundo lleno de interrupciones.
+    *   La importancia del descanso para la productividad a largo plazo (prevenir el burnout).
+
+---
+
+### Módulo 4: Profesionalismo y Carrera
+
+*   **4.1. Ética en la Tecnología:**
+    *   Privacidad de datos, sesgos en algoritmos y responsabilidad social del ingeniero.
+    *   Tomar decisiones éticas en el diseño y desarrollo de software.
+*   **4.2. Finanzas para Desarrolladores:**
+    *   Entender modelos de negocio (SaaS, B2B, B2C).
+    *   Negociación de salarios y comprensión de paquetes de compensación (acciones, bonos).
+*   **4.3. Construcción de una Marca Personal y Networking:**
+    *   Crear un perfil de LinkedIn y GitHub atractivo.
+    *   Cómo participar en comunidades online y eventos (meetups, conferencias).
+    *   La importancia de construir una red de contactos profesionales.
+
+---
+
+**Evaluación:** A diferencia de los niveles técnicos, la evaluación de estas habilidades será continua y basada en la observación durante los proyectos en equipo, la calidad de la comunicación en las revisiones de código, la claridad de la documentación y presentaciones periódicas sobre temas no técnicos.

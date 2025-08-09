@@ -1,0 +1,65 @@
+# Especialización: Desarrollo de Videojuegos
+
+**Objetivo:** Proveer a los estudiantes las habilidades técnicas y conceptuales para diseñar, programar y lanzar videojuegos. Se explorarán los motores de juego líderes en la industria, así como los principios de diseño, arte y monetización que rigen la creación de experiencias interactivas exitosas.
+
+---
+
+### Módulo 1: Fundamentos del Diseño de Videojuegos (Game Design)
+
+*   **1.1. Teoría de la Diversión:**
+    *   ¿Qué hace que un juego sea divertido? Bucles de jugabilidad (gameplay loops), riesgo y recompensa.
+    *   Tipos de jugadores y motivaciones (Taxonomía de Bartle).
+*   **1.2. Mecánicas, Dinámicas y Estéticas (MDA Framework):**
+    *   **Mecánicas:** Las reglas y acciones del juego.
+    *   **Dinámicas:** El comportamiento emergente que resulta de las mecánicas.
+    *   **Estéticas:** Las respuestas emocionales que el juego evoca en el jugador.
+*   **1.3. Prototipado y Documentación:**
+    *   Creación de prototipos en papel para probar ideas rápidamente.
+    *   El Documento de Diseño de Juego (GDD): La "biblia" del proyecto.
+
+---
+
+### Módulo 2: Desarrollo 2D con Godot Engine
+
+*   **2.1. Introducción a Godot:**
+    *   ¿Por qué Godot? Filosofía open-source, ligereza y una comunidad en crecimiento.
+    *   Interfaz del editor: Nodos, escenas y señales.
+*   **2.2. GDScript (El Lenguaje de Godot):**
+    *   Sintaxis similar a Python, fácil de aprender.
+    *   Programación de movimiento del jugador, físicas y colisiones.
+*   **2.3. Creación de un Juego 2D Completo:**
+    *   **Arte y Animación:** Spritesheets y el nodo `AnimatedSprite`.
+    *   **UI (Interfaz de Usuario):** Menús, puntuaciones y vidas.
+    *   **Sonido:** Efectos de sonido y música de fondo.
+*   **Proyecto:** Crear un juego de plataformas 2D clásico, con un personaje que pueda saltar, recolectar ítems y evitar enemigos.
+
+---
+
+### Módulo 3: Desarrollo 3D con Unity
+
+*   **3.1. Introducción a Unity y C#:**
+    *   Unity como estándar de la industria para juegos indie y AA.
+    *   Fundamentos de C# para el desarrollo de juegos.
+    *   El editor de Unity: GameObjects, Componentes y Prefabs.
+*   **3.2. Físicas y Entornos 3D:**
+    *   Rigidbodies, Colliders y materiales físicos.
+    *   Iluminación, cámaras y post-procesado para crear atmósferas.
+*   **3.3. Mecánicas de Juego 3D:**
+    *   Controladores de personaje en primera y tercera persona.
+    *   Sistemas de inventario y habilidades.
+*   **Proyecto:** Desarrollar un prototipo de juego de aventuras en 3D donde el jugador deba explorar un pequeño nivel, resolver un puzzle simple y alcanzar un objetivo.
+
+---
+
+### Módulo 4: Tópicos Avanzados y Publicación
+
+*   **4.1. Inteligencia Artificial (IA) para Juegos:**
+    *   Máquinas de estado para controlar el comportamiento de los enemigos (patrullar, perseguir, atacar).
+    *   Pathfinding (búsqueda de caminos) con NavMesh.
+*   **4.2. Shaders y Gráficos por Procedimiento:**
+    *   Introducción a la programación de shaders para efectos visuales personalizados.
+    *   Generación procedural de contenido (niveles, ítems) para rejugabilidad infinita.
+*   **4.3. Optimización y Publicación:**
+    *   Profiling: Identificar y solucionar cuellos de botella en el rendimiento.
+    *   Estrategias de monetización (premium, free-to-play, anuncios).
+    *   El proceso de construir y publicar un juego en plataformas como Steam, Itch.io o la Google Play Store.

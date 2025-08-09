@@ -1,0 +1,68 @@
+<svg width="400" height="240" viewBox="0 0 400 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="240" fill="#f8fafc" rx="8"/>
+  
+  <!-- Dashboard Container -->
+  <rect x="20" y="20" width="360" height="200" fill="white" rx="8" stroke="#e2e8f0" stroke-width="2"/>
+  
+  <!-- Header -->
+  <rect x="20" y="20" width="360" height="40" fill="#1e293b" rx="8"/>
+  <text x="35" y="42" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">Analytics Dashboard</text>
+  <circle cx="350" cy="40" r="8" fill="#10b981"/>
+  <text x="345" y="44" font-family="Arial, sans-serif" font-size="8" fill="white">●</text>
+  
+  <!-- KPI Cards -->
+  <rect x="35" y="75" width="70" height="40" fill="#dbeafe" rx="6" stroke="#3b82f6" stroke-width="1"/>
+  <text x="40" y="88" font-family="Arial, sans-serif" font-size="8" fill="#1e40af">Total Users</text>
+  <text x="40" y="105" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1e40af">24,567</text>
+  
+  <rect x="115" y="75" width="70" height="40" fill="#dcfce7" rx="6" stroke="#16a34a" stroke-width="1"/>
+  <text x="120" y="88" font-family="Arial, sans-serif" font-size="8" fill="#15803d">Revenue</text>
+  <text x="120" y="105" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#15803d">$89,432</text>
+  
+  <rect x="195" y="75" width="70" height="40" fill="#fef3c7" rx="6" stroke="#d97706" stroke-width="1"/>
+  <text x="200" y="88" font-family="Arial, sans-serif" font-size="8" fill="#92400e">Conversion</text>
+  <text x="200" y="105" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#92400e">3.2%</text>
+  
+  <rect x="275" y="75" width="70" height="40" fill="#fce7f3" rx="6" stroke="#ec4899" stroke-width="1"/>
+  <text x="280" y="88" font-family="Arial, sans-serif" font-size="8" fill="#be185d">Bounce Rate</text>
+  <text x="280" y="105" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#be185d">42.1%</text>
+  
+  <!-- Main Chart Area -->
+  <rect x="35" y="130" width="200" height="75" fill="#f8fafc" rx="4" stroke="#e2e8f0"/>
+  <text x="40" y="145" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#374151">Traffic Overview</text>
+  
+  <!-- Line Chart -->
+  <polyline points="45,190 60,175 75,180 90,165 105,170 120,155 135,160 150,145 165,150 180,140 195,145 210,135 225,140" 
+            fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Chart Points -->
+  <circle cx="45" cy="190" r="2" fill="#3b82f6"/>
+  <circle cx="90" cy="165" r="2" fill="#3b82f6"/>
+  <circle cx="135" cy="160" r="2" fill="#3b82f6"/>
+  <circle cx="180" cy="140" r="2" fill="#3b82f6"/>
+  <circle cx="225" cy="140" r="2" fill="#3b82f6"/>
+  
+  <!-- Side Panel -->
+  <rect x="250" y="130" width="95" height="75" fill="white" rx="4" stroke="#e2e8f0"/>
+  <text x="255" y="145" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#374151">Top Pages</text>
+  
+  <!-- Page List -->
+  <rect x="255" y="155" width="85" height="12" fill="#f1f5f9" rx="2"/>
+  <text x="258" y="163" font-family="Arial, sans-serif" font-size="7" fill="#374151">/dashboard - 1,234 views</text>
+  
+  <rect x="255" y="170" width="85" height="12" fill="#f1f5f9" rx="2"/>
+  <text x="258" y="178" font-family="Arial, sans-serif" font-size="7" fill="#374151">/products - 987 views</text>
+  
+  <rect x="255" y="185" width="85" height="12" fill="#f1f5f9" rx="2"/>
+  <text x="258" y="193" font-family="Arial, sans-serif" font-size="7" fill="#374151">/about - 654 views</text>
+  
+  <!-- Real-time Indicator -->
+  <circle cx="360" cy="80" r="4" fill="#ef4444"/>
+  <text x="350" y="95" font-family="Arial, sans-serif" font-size="6" fill="#374151">Live</text>
+  
+  <!-- Data Visualization Elements -->
+  <circle cx="70" cy="50" r="3" fill="#3b82f6" opacity="0.6"/>
+  <circle cx="85" cy="45" r="2" fill="#10b981" opacity="0.6"/>
+  <circle cx="100" cy="55" r="4" fill="#f59e0b" opacity="0.6"/>
+</svg>

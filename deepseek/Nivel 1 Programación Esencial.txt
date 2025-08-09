@@ -1,0 +1,82 @@
+# Nivel 1: Programación Esencial
+
+**Objetivo del Nivel:** Dotar al estudiante de las habilidades fundamentales de programación utilizando un lenguaje de alto nivel. Al finalizar, el alumno podrá escribir scripts para resolver problemas lógicos, manipular datos básicos y comprender la estructura de un programa.
+
+**Lenguaje Vehicular:** Python (por su sintaxis limpia, versatilidad y amplia adopción en la industria).
+
+---
+
+### Módulo 1: Sintaxis y Fundamentos de Python
+
+*   **1.1. ¡Hola, Mundo! - Tu Primer Programa:**
+    *   Instalación del intérprete de Python y configuración del entorno.
+    *   Ejecutar un script de Python desde la terminal.
+    *   La función `print()`.
+*   **1.2. Variables y Tipos de Datos Primitivos:**
+    *   **Variables:** Contenedores para almacenar datos.
+    *   **Tipos de Datos:**
+        *   `string` (texto)
+        *   `integer` (números enteros)
+        *   `float` (números decimales)
+        *   `boolean` (verdadero/falso)
+    *   Tipado dinámico: ventajas y desventajas.
+*   **1.3. Operadores:**
+    *   **Aritméticos:** `+`, `-`, `*`, `/`, `%` (módulo), `**` (potencia).
+    *   **De Comparación:** `==`, `!=`, `>`, `<`, `>=`, `<=`.
+    *   **Lógicos:** `and`, `or`, `not`.
+
+---
+
+### Módulo 2: Estructuras de Control
+
+*   **2.1. Control de Flujo Condicional:**
+    *   La sentencia `if` para tomar decisiones.
+    *   `else` para casos alternativos.
+    *   `elif` para múltiples condiciones.
+*   **2.2. Bucles y Repeticiones:**
+    *   **Bucle `for`:** Iterar sobre secuencias (listas, strings).
+    *   **Bucle `while`:** Repetir mientras una condición sea verdadera.
+    *   **Control de bucles:** `break` (romper) y `continue` (saltar a la siguiente iteración).
+
+---
+
+### Módulo 3: Estructuras de Datos
+
+*   **3.1. Listas (Arrays):**
+    *   Creación y manipulación de colecciones ordenadas.
+    *   Acceso a elementos por índice.
+    *   Métodos comunes: `append()`, `pop()`, `len()`.
+*   **3.2. Diccionarios (Objetos/Mapas):**
+    *   Estructuras de clave-valor para datos no ordenados.
+    *   Creación, acceso y modificación de datos.
+*   **3.3. Tuplas y Conjuntos (Sets):**
+    *   **Tuplas:** Listas inmutables (no se pueden cambiar).
+    *   **Conjuntos:** Colecciones de elementos únicos sin orden.
+
+---
+
+### Módulo 4: Funciones y Modularidad
+
+*   **4.1. Funciones: El Principio DRY (Don't Repeat Yourself):**
+    *   Definir y llamar a funciones.
+    *   **Parámetros y Argumentos:** Pasar datos a las funciones.
+    *   La sentencia `return` para devolver resultados.
+*   **4.2. Alcance (Scope) de las Variables:**
+    *   Variables locales vs. globales.
+*   **4.3. Módulos y Paquetes:**
+    *   Importar código de otros archivos para reutilizarlo.
+    *   Introducción a la librería estándar de Python (módulos `math`, `random`).
+
+---
+
+### Módulo 5: Manejo de Errores y Archivos
+
+*   **5.1. Gestión de Errores (Excepciones):**
+    *   El bloque `try...except` para capturar y manejar errores.
+    *   Evitar que el programa se detenga por fallos inesperados.
+*   **5.2. Lectura y Escritura de Archivos:**
+    *   Abrir, leer, escribir y cerrar archivos de texto (`.txt`).
+
+---
+
+**Proyecto Final del Nivel 1:** Desarrollar una aplicación de terminal para gestionar una "Lista de Tareas" (To-Do List). El programa deberá permitir al usuario: añadir tareas, ver todas las tareas, marcar una tarea como completada y guardar la lista en un archivo de texto para que persista entre ejecuciones del programa. Deberá estar estructurado en funciones.

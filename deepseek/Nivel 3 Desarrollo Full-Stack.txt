@@ -1,0 +1,69 @@
+# Nivel 3: Desarrollo Full-Stack
+
+**Objetivo del Nivel:** Capacitar al estudiante para diseñar, desarrollar y desplegar aplicaciones web completas. Se abordará la creación de servicios de backend (la lógica del servidor), la construcción de interfaces de usuario interactivas en el frontend y la gestión de bases de datos para la persistencia de la información.
+
+---
+
+### Módulo 1: Desarrollo de Backend
+
+*   **1.1. Introducción al Desarrollo Web Backend:**
+    *   El modelo Petición-Respuesta (Request-Response) en detalle.
+    *   **APIs RESTful:** Principios y buenas prácticas para construir APIs.
+*   **1.2. Creación de una API con un Framework Web:**
+    *   **Framework:** FastAPI o Flask (Python) por su simplicidad y rendimiento.
+    *   **Rutas (Endpoints):** Definir las URLs de la API.
+    *   **Controladores:** La lógica que maneja las peticiones.
+*   **1.3. Validación de Datos y Modelos:**
+    *   Uso de Pydantic (con FastAPI) para definir y validar los datos de entrada y salida.
+    *   Asegurar la integridad de los datos que recibe la API.
+
+---
+
+### Módulo 2: Bases de Datos
+
+*   **2.1. Fundamentos de Bases de Datos:**
+    *   **Bases de Datos Relacionales (SQL):** Estructura en tablas, filas y columnas. Conceptos de Clave Primaria y Clave Foránea.
+    *   **Bases de Datos No Relacionales (NoSQL):** Flexibilidad y escalabilidad (ej. Documentales como MongoDB).
+*   **2.2. SQL (Structured Query Language):**
+    *   **Consultas básicas:** `SELECT`, `FROM`, `WHERE`.
+    *   **Manipulación de datos:** `INSERT`, `UPDATE`, `DELETE`.
+    *   **Uniones (JOINs):** Combinar datos de múltiples tablas.
+*   **2.3. ORM (Object-Relational Mapping):**
+    *   Abstraer las consultas SQL y trabajar con objetos en el código.
+    *   Introducción a SQLAlchemy (Python).
+
+---
+
+### Módulo 3: Desarrollo de Frontend
+
+*   **3.1. Las Tres Tecnologías del Navegador:**
+    *   **HTML5:** La estructura y el contenido de la web.
+    *   **CSS3:** El estilo y la presentación visual.
+    *   **JavaScript (ES6+):** La interactividad y la lógica en el cliente.
+*   **3.2. Fundamentos de JavaScript Moderno:**
+    *   Manipulación del DOM (Document Object Model): Cambiar el contenido de la página dinámicamente.
+    *   Manejo de Eventos (clicks, formularios).
+    *   Peticiones asíncronas con `fetch` para consumir la API del backend.
+*   **3.3. Frameworks de Frontend (Introducción):**
+    *   **¿Por qué usar un framework?:** React, Vue o Svelte.
+    *   **Componentes:** Construir interfaces de usuario reutilizables.
+    *   **Estado (State):** Gestionar los datos que cambian en la interfaz.
+
+---
+
+### Módulo 4: Conexión y Despliegue
+
+*   **4.1. Autenticación y Autorización:**
+    *   Estrategias básicas de login (usuario/contraseña).
+    *   Hashing de contraseñas (nunca guardarlas en texto plano).
+    *   Introducción a JWT (JSON Web Tokens) para proteger rutas.
+*   **4.2. Contenerización con Docker:**
+    *   **¿Qué es Docker?:** Empaquetar la aplicación y sus dependencias en un contenedor.
+    *   Creación de un `Dockerfile` para la aplicación backend.
+    *   Uso de `docker-compose` para orquestar la base de datos y el backend.
+*   **4.3. Despliegue (Deployment):**
+    *   Introducción a plataformas como Render, Vercel o Heroku para desplegar aplicaciones web de forma sencilla.
+
+---
+
+**Proyecto Final del Nivel 3:** Desarrollar una aplicación web Full-Stack completa. Ejemplo: un blog simple. El backend (API REST en Python/FastAPI) gestionará usuarios, posts y comentarios, almacenando todo en una base de datos SQL. El frontend (en JavaScript puro o un framework simple) permitirá a los usuarios registrarse, iniciar sesión, crear posts, ver los posts de otros y comentar. Todo el proyecto deberá estar "dockerizado" para facilitar su ejecución.

@@ -1,0 +1,106 @@
+<svg width="400" height="240" viewBox="0 0 400 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="240" fill="#f1f5f9" rx="8"/>
+  
+  <!-- Chat Application Window -->
+  <rect x="20" y="20" width="360" height="200" fill="white" rx="8" stroke="#e2e8f0" stroke-width="2"/>
+  
+  <!-- Header -->
+  <rect x="20" y="20" width="360" height="40" fill="#4f46e5" rx="8"/>
+  <text x="35" y="42" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">ChatApp</text>
+  
+  <!-- Online Status -->
+  <circle cx="320" cy="40" r="6" fill="#10b981"/>
+  <text x="335" y="44" font-family="Arial, sans-serif" font-size="10" fill="white">Online</text>
+  
+  <!-- Sidebar -->
+  <rect x="20" y="60" width="100" height="160" fill="#f8fafc" stroke="#e2e8f0"/>
+  
+  <!-- Chat Rooms -->
+  <text x="25" y="80" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#374151">Rooms</text>
+  
+  <rect x="25" y="90" width="90" height="20" fill="#4f46e5" rx="4"/>
+  <text x="30" y="102" font-family="Arial, sans-serif" font-size="9" fill="white"># general</text>
+  <circle cx="105" cy="100" r="4" fill="#ef4444"/>
+  <text x="102" y="103" font-family="Arial, sans-serif" font-size="6" fill="white">3</text>
+  
+  <rect x="25" y="115" width="90" height="20" fill="white" rx="4" stroke="#e5e7eb"/>
+  <text x="30" y="127" font-family="Arial, sans-serif" font-size="9" fill="#6b7280"># random</text>
+  
+  <rect x="25" y="140" width="90" height="20" fill="white" rx="4" stroke="#e5e7eb"/>
+  <text x="30" y="152" font-family="Arial, sans-serif" font-size="9" fill="#6b7280"># dev-team</text>
+  
+  <!-- Online Users -->
+  <text x="25" y="175" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#374151">Online (4)</text>
+  
+  <circle cx="35" cy="190" r="6" fill="#10b981"/>
+  <text x="45" y="194" font-family="Arial, sans-serif" font-size="8" fill="#374151">Alice</text>
+  
+  <circle cx="35" cy="205" r="6" fill="#10b981"/>
+  <text x="45" y="209" font-family="Arial, sans-serif" font-size="8" fill="#374151">Bob</text>
+  
+  <!-- Main Chat Area -->
+  <rect x="120" y="60" width="260" height="160" fill="white"/>
+  
+  <!-- Chat Header -->
+  <rect x="120" y="60" width="260" height="30" fill="#f8fafc" stroke="#e5e7eb"/>
+  <text x="130" y="78" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#374151"># general</text>
+  <text x="330" y="78" font-family="Arial, sans-serif" font-size="9" fill="#6b7280">4 members</text>
+  
+  <!-- Messages -->
+  <g transform="translate(130, 100)">
+    <!-- Message 1 -->
+    <circle cx="10" cy="10" r="8" fill="#3b82f6"/>
+    <text x="6" y="14" font-family="Arial, sans-serif" font-size="8" fill="white">A</text>
+    <text x="25" y="10" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#374151">Alice</text>
+    <text x="60" y="10" font-family="Arial, sans-serif" font-size="7" fill="#6b7280">2:30 PM</text>
+    <text x="25" y="22" font-family="Arial, sans-serif" font-size="9" fill="#374151">Hey everyone! How's the project going?</text>
+    
+    <!-- Message 2 -->
+    <circle cx="10" cy="40" r="8" fill="#10b981"/>
+    <text x="6" y="44" font-family="Arial, sans-serif" font-size="8" fill="white">B</text>
+    <text x="25" y="40" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#374151">Bob</text>
+    <text x="50" y="40" font-family="Arial, sans-serif" font-size="7" fill="#6b7280">2:31 PM</text>
+    <text x="25" y="52" font-family="Arial, sans-serif" font-size="9" fill="#374151">Great! Just finished the API integration 🚀</text>
+    
+    <!-- Message 3 (Current User) -->
+    <g transform="translate(150, 70)">
+      <rect x="-80" y="-5" width="120" height="25" fill="#4f46e5" rx="12"/>
+      <text x="-75" y="5" font-family="Arial, sans-serif" font-size="9" fill="white">Awesome work! Let's deploy it</text>
+      <text x="-75" y="15" font-family="Arial, sans-serif" font-size="7" fill="#c7d2fe">2:32 PM</text>
+    </g>
+    
+    <!-- Typing Indicator -->
+    <circle cx="10" cy="110" r="8" fill="#f59e0b"/>
+    <text x="6" y="114" font-family="Arial, sans-serif" font-size="8" fill="white">C</text>
+    <text x="25" y="110" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#374151">Charlie</text>
+    <text x="25" y="122" font-family="Arial, sans-serif" font-size="9" fill="#6b7280" opacity="0.7">is typing...</text>
+    
+    <!-- Typing dots animation -->
+    <circle cx="85" cy="118" r="1" fill="#6b7280">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="90" cy="118" r="1" fill="#6b7280">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="95" cy="118" r="1" fill="#6b7280">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Message Input -->
+  <rect x="130" y="190" width="200" height="20" fill="#f9fafb" rx="10" stroke="#d1d5db"/>
+  <text x="140" y="202" font-family="Arial, sans-serif" font-size="9" fill="#9ca3af">Type a message...</text>
+  
+  <!-- Send Button -->
+  <circle cx="350" cy="200" r="10" fill="#4f46e5"/>
+  <text x="346" y="204" font-family="Arial, sans-serif" font-size="10" fill="white">→</text>
+  
+  <!-- File Upload -->
+  <circle cx="320" cy="200" r="8" fill="#6b7280"/>
+  <text x="316" y="204" font-family="Arial, sans-serif" font-size="8" fill="white">📎</text>
+  
+  <!-- Notification Badge -->
+  <circle cx="370" cy="30" r="8" fill="#ef4444"/>
+  <text x="367" y="34" font-family="Arial, sans-serif" font-size="8" fill="white">5</text>
+</svg>

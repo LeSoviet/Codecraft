@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Interactivo</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- TAREA 6: Incluye la librería GSAP y su plugin ScrollTrigger aquí -->
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">MiPortfolio</a>
+      <div class="nav__menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#home" class="nav__link">Inicio</a></li>
+          <li class="nav__item"><a href="#about" class="nav__link">Sobre Mí</a></li>
+          <li class="nav__item"><a href="#projects" class="nav__link">Proyectos</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="nav__buttons">
+        <button id="theme-toggle" class="theme-button">🌙</button>
+        <div class="nav__toggle" id="nav-toggle">...</div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero__container container">
+        <h1 class="hero__title">Desarrollador Creativo</h1>
+        <p class="hero__subtitle">Construyendo experiencias web memorables.</p>
+        <a href="#contact" class="button hero__button">Hablemos</a>
+      </div>
+    </section>
+
+    <!-- Otras secciones aquí -->
+
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<svg width="400" height="240" viewBox="0 0 400 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="240" fill="#fafafa" rx="8"/>
+  
+  <!-- Browser Window -->
+  <rect x="20" y="20" width="360" height="200" fill="white" rx="8" stroke="#e5e7eb" stroke-width="2"/>
+  
+  <!-- Browser Header -->
+  <rect x="20" y="20" width="360" height="35" fill="#f9fafb" rx="8"/>
+  <circle cx="40" cy="37" r="5" fill="#ef4444"/>
+  <circle cx="60" cy="37" r="5" fill="#f59e0b"/>
+  <circle cx="80" cy="37" r="5" fill="#10b981"/>
+  
+  <!-- URL Bar -->
+  <rect x="110" y="28" width="200" height="18" fill="white" rx="9" stroke="#d1d5db"/>
+  <text x="120" y="39" font-family="Arial, sans-serif" font-size="9" fill="#6b7280">johndoe.dev</text>
+  
+  <!-- Hero Section -->
+  <rect x="40" y="70" width="320" height="60" fill="linear-gradient(135deg, #667eea 0%, #764ba2 100%)" rx="8"/>
+  
+  <!-- Profile Image -->
+  <circle cx="100" cy="100" r="20" fill="white" opacity="0.9"/>
+  <circle cx="100" cy="100" r="15" fill="#3b82f6"/>
+  <text x="95" y="105" font-family="Arial, sans-serif" font-size="12" fill="white">👨‍💻</text>
+  
+  <!-- Hero Text -->
+  <text x="140" y="90" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">John Doe</text>
+  <text x="140" y="105" font-family="Arial, sans-serif" font-size="12" fill="white" opacity="0.9">Full Stack Developer</text>
+  <text x="140" y="120" font-family="Arial, sans-serif" font-size="10" fill="white" opacity="0.8">Creating amazing web experiences</text>
+  
+  <!-- Navigation -->
+  <rect x="40" y="140" width="320" height="25" fill="#f8fafc" rx="4"/>
+  <text x="50" y="155" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#374151">About</text>
+  <text x="100" y="155" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">Projects</text>
+  <text x="150" y="155" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">Skills</text>
+  <text x="190" y="155" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">Contact</text>
+  
+  <!-- Active indicator -->
+  <rect x="45" y="160" width="40" height="2" fill="#3b82f6" rx="1"/>
+  
+  <!-- Project Cards -->
+  <rect x="50" y="175" width="90" height="35" fill="white" rx="6" stroke="#e5e7eb"/>
+  <rect x="55" y="180" width="80" height="15" fill="#dbeafe" rx="3"/>
+  <text x="58" y="189" font-family="Arial, sans-serif" font-size="8" fill="#1e40af">E-commerce App</text>
+  <text x="58" y="200" font-family="Arial, sans-serif" font-size="7" fill="#6b7280">React • Node.js</text>
+  
+  <rect x="155" y="175" width="90" height="35" fill="white" rx="6" stroke="#e5e7eb"/>
+  <rect x="160" y="180" width="80" height="15" fill="#dcfce7" rx="3"/>
+  <text x="163" y="189" font-family="Arial, sans-serif" font-size="8" fill="#15803d">Task Manager</text>
+  <text x="163" y="200" font-family="Arial, sans-serif" font-size="7" fill="#6b7280">Vue.js • Firebase</text>
+  
+  <rect x="260" y="175" width="90" height="35" fill="white" rx="6" stroke="#e5e7eb"/>
+  <rect x="265" y="180" width="80" height="15" fill="#fef3c7" rx="3"/>
+  <text x="268" y="189" font-family="Arial, sans-serif" font-size="8" fill="#92400e">Weather App</text>
+  <text x="268" y="200" font-family="Arial, sans-serif" font-size="7" fill="#6b7280">JavaScript • API</text>
+  
+  <!-- Floating Elements (Animation Indicators) -->
+  <circle cx="320" cy="80" r="3" fill="#3b82f6" opacity="0.6">
+    <animate attributeName="cy" values="80;75;80" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  
+  <circle cx="340" cy="90" r="2" fill="#10b981" opacity="0.7">
+    <animate attributeName="cy" values="90;85;90" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  
+  <circle cx="330" cy="110" r="4" fill="#f59e0b" opacity="0.5">
+    <animate attributeName="cy" values="110;105;110" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Skills Icons -->
+  <circle cx="70" cy="60" r="8" fill="#fbbf24" opacity="0.2"/>
+  <text x="66" y="64" font-family="Arial, sans-serif" font-size="8" fill="#f59e0b">JS</text>
+  
+  <circle cx="320" cy="160" r="8" fill="#3b82f6" opacity="0.2"/>
+  <text x="315" y="164" font-family="Arial, sans-serif" font-size="8" fill="#3b82f6">React</text>
+  
+  <!-- Social Links -->
+  <circle cx="300" cy="155" r="6" fill="#6b7280" opacity="0.3"/>
+  <text x="297" y="158" font-family="Arial, sans-serif" font-size="6" fill="#374151">in</text>
+  
+  <circle cx="315" cy="155" r="6" fill="#6b7280" opacity="0.3"/>
+  <text x="312" y="158" font-family="Arial, sans-serif" font-size="6" fill="#374151">gh</text>
+</svg>
